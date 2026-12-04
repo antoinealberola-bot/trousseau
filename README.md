@@ -1,2 +1,2 @@
 # trousseau
-Mini-jeu web d'entraînement du kit « Preuve à l'appui » : salles, clés et portes, avec des pièges cachés exprès pour apprendre à exiger de Claude Code une preuve que ça marche vraiment.
+Mini-jeu web en vue de dessus : trois salles et un couloir, un joueur qui se déplace aux flèches (ou ZQSD) de la salle de départ à la salle d'arrivée.
